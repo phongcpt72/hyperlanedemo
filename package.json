@@ -1,0 +1,27 @@
+{
+  "name": "hyperlane",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:crosschain": "hardhat test test/RatingSenderToConsumer.test.js",
+    "node": "hardhat node",
+    "node:arbitrum": "hardhat node --fork $ARBITRUM_RPC_URL --port=8546",
+    "fork:ethereum": "hardhat node",
+    "fork:ethereum:latest": "hardhat node --fork $MAINNET_RPC_URL",
+    "fork:arbitrum": "hardhat node --fork $ARBITRUM_RPC_URL --port=8546",
+    "deploy:rating": "hardhat run scripts/deploy-rating-sender.js",
+    "deploy:consumer": "hardhat run scripts/deploy-rating-consumer.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "dotenv": "^17.2.3",
+    "hardhat": "^2.26.5"
+  }
+}
